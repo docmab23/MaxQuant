@@ -1,0 +1,1 @@
+dotnet ./MaxQuant_v2.8.1.0/bin/MaxQuantCmd.dll --create --newMqpar mqpar.xml --LCMSType TD --instrumentType "BT" --pathRawFileFolder "./instrument files" --pathFasta  UP000005640_9606.fasta 
